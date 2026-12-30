@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <meta name="robots" content="noindex">
-    <title>Unity Web Player | ArkenstoneFireFightingVR</title>
+    <title>FORGED Fireground</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
     <link rel="stylesheet" href="TemplateData/diagnostics.css">
@@ -24,7 +24,7 @@
         <div id="unity-logo-title-footer"></div>
         <div id="unity-fullscreen-button"></div>
         <img id="diagnostics-icon" src="TemplateData/webmemd-icon.png">
-        <div id="unity-build-title">ArkenstoneFireFightingVR</div>
+        <div id="unity-build-title">FORGED Fireground</div>
       </div>
     </div>
     <script>
@@ -56,12 +56,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/1221_0003_DemoOnScene.loader.js";
+      var loaderUrl = buildUrl + "/1230_DemoOnScene.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/1221_0003_DemoOnScene.data.unityweb",
-        frameworkUrl: buildUrl + "/1221_0003_DemoOnScene.framework.js.unityweb",
-        codeUrl: buildUrl + "/1221_0003_DemoOnScene.wasm.unityweb",
+        dataUrl: buildUrl + "/1230_DemoOnScene.data.unityweb",
+        frameworkUrl: buildUrl + "/1230_DemoOnScene.framework.js.unityweb",
+        codeUrl: buildUrl + "/1230_DemoOnScene.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "ArkenstoneFireFightingVR",
@@ -114,8 +114,8 @@
 
       } else {
         // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
-        canvas.style.width = "960px";
-        canvas.style.height = "600px";
+        canvas.style.width = "100%";
+        canvas.style.height = "calc(100% - 40px)";
       }
 
       document.querySelector("#unity-loading-bar").style.display = "block";
